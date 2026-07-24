@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Himanshu Singh — Full Stack Web Developer (MERN Stack) &amp; B.Tech IT Student. Building responsive, AI-powered web applications from first line of code to production deploy." />
+  <meta name="keywords" content="Himanshu Singh, Full Stack Developer, MERN Stack, React, Node.js, Portfolio, Web Developer" />
+  <meta name="author" content="Himanshu Singh" />
+  <title>Himanshu Singh — Full Stack Developer | Portfolio</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- NAVIGATION                                  -->
+  <!-- ═══════════════════════════════════════════ -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#landing" class="nav-logo">HS</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#landing" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- SECTION 1 — LANDING                        -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section id="landing" class="section landing-section">
+    <div class="particles" id="particles"></div>
+    <div class="landing-content">
+      <h1 class="landing-name" id="landing-name"></h1>
+      <p class="landing-designation" id="landing-designation">
+        Full Stack Web Developer (MERN Stack) · B.Tech Information Technology Student
+      </p>
+      <p class="landing-intro" id="landing-intro">
+        I build responsive, AI-powered web applications from first line of code to production deploy. Over the past two years I've shipped full-stack products on the MERN stack — most recently a resume-analysis SaaS tool serving 50+ users on the Google Gemini API — while grounding every release in clean REST APIs, secure authentication, and interfaces people actually enjoy using. Alongside coursework at MSIT Delhi, I've led as Class Representative for 60+ students, sharpening the coordination and communication skills that carry over into how I run a project. I'm currently focused on deepening my backend architecture and AI-integration skills while looking for opportunities to build products with real users. If you're hiring, collaborating, or just want to talk shop — I'd love to hear from you.
+      </p>
+      <div class="landing-cta" id="landing-cta">
+        <a href="#about" class="btn btn-primary">
+          <span>Learn More About Me</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-secondary">
+          <span>Get In Touch</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        </a>
+      </div>
+      <div class="landing-socials" id="landing-socials">
+        <a href="https://github.com/Himanshu-04-coder" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="https://linkedin.com/in/himanshu-singh" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <a href="mailto:himanshusingh8102004@gmail.com" class="social-icon" aria-label="Email">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- SECTION 2 — ABOUT ME                       -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="section-header animate-on-scroll" data-animation="fadeInUp">
+        <span class="section-eyebrow">// about me</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+
+      <div class="about-grid">
+        <!-- Left: Profile Image -->
+        <div class="about-image-wrapper animate-on-scroll" data-animation="fadeInLeft">
+          <div class="about-image-decor"></div>
+          <div class="about-image-container">
+            <img src="assets/images/profile/profile.jpg" alt="Himanshu Singh — Full Stack Developer" class="about-image" />
+          </div>
+          <div class="about-view-work" id="about-view-work">
+            <a href="#experience" class="view-work-btn stagger-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+              <span>Work Experience</span>
+            </a>
+            <a href="#education" class="view-work-btn stagger-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 4 3 6 3s6-1 6-3v-5"/></svg>
+              <span>Education</span>
+            </a>
+            <a href="#projects" class="view-work-btn stagger-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              <span>Projects</span>
+            </a>
+            <a href="#skills" class="view-work-btn stagger-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <span>Skills</span>
+            </a>
+            <a href="#certifications" class="view-work-btn stagger-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+              <span>Certifications</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Summary + Mission/Vision -->
+        <div class="about-content">
+          <div class="about-summary animate-on-scroll" data-animation="fadeInRight">
+            <p>I'm a B.Tech Information Technology student at Maharaja Surajmal Institute of Technology, Delhi (Class of 2027, CGPA 8.48/10), and a full stack developer who works comfortably across the entire MERN stack — React.js and Tailwind CSS on the frontend, Node.js and Express.js on the backend, MongoDB for data. My day-to-day toolkit includes REST API design, JWT authentication with bcrypt, and integrating third-party AI APIs like Google Gemini into production features rather than demos. I reach for Postman, Git and GitHub, Multer, and Puppeteer whenever a project needs file handling or generated reports, and I deploy on Netlify and Render. What sets me apart isn't just the stack — it's follow-through: I've taken a resume-analysis product from a blank repo to a live SaaS tool with 50+ users. I balance that build-and-ship instinct with leadership experience, having coordinated technical events for two annual fests and served as Class Representative for over 60 students. I'm looking for the next place to apply both halves of that — solid engineering and steady ownership.</p>
+          </div>
+
+          <div class="about-cards">
+            <div class="mission-vision-card animate-on-scroll" data-animation="flipInY">
+              <div class="mv-card-inner">
+                <div class="mv-icon">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+                </div>
+                <h3>Mission</h3>
+                <p>Build practical, AI-assisted software that removes friction from people's everyday work — and ship it well enough that it's actually used.</p>
+              </div>
+            </div>
+            <div class="mission-vision-card animate-on-scroll" data-animation="flipInY" style="animation-delay: 0.2s;">
+              <div class="mv-card-inner">
+                <div class="mv-icon">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </div>
+                <h3>Vision</h3>
+                <p>Grow into a full-stack engineer trusted to take a product from a rough idea to a reliable, scaled release.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- SECTION 3 — WORK EXPERIENCE                -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section id="experience" class="section experience-section">
+    <div class="container">
+      <div class="section-header animate-on-scroll" data-animation="fadeInUp">
+        <span class="section-eyebrow">// experience</span>
+        <h2 class="section-title">Work Experience</h2>
+      </div>
+
+      <div class="timeline">
+        <!-- Role 1 -->
+        <div class="timeline-item animate-on-scroll" data-animation="fadeInLeft">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-card-left">
+              <span class="employment-badge">Leadership</span>
+              <h3 class="role-title">Class Representative</h3>
+              <p class="company-name">MSIT Delhi</p>
+              <p class="role-duration">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                2023 – Present
+              </p>
+              <p class="role-location">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Delhi, India
+              </p>
+            </div>
+            <div class="timeline-card-right">
+              <h4 class="card-subtitle">Key Responsibilities</h4>
+              <ul class="card-bullets">
+                <li class="stagger-item">Acted as the primary liaison between 60+ students and faculty for academic and administrative matters</li>
+                <li class="stagger-item">Coordinated scheduling, communication, and logistics across the batch on an ongoing basis</li>
+                <li class="stagger-item">Resolved day-to-day student concerns, escalating where needed with clear, structured communication</li>
+              </ul>
+              <h4 class="card-subtitle">Key Achievements</h4>
+              <ul class="card-bullets achievements-list">
+                <li class="stagger-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+                  Sustained a single point of contact for a 60+ student cohort across multiple academic terms
+                </li>
+                <li class="stagger-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+                  Built consistent trust with faculty through reliable, transparent coordination
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Role 2 -->
+        <div class="timeline-item animate-on-scroll" data-animation="fadeInRight">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-card-left">
+              <span class="employment-badge">Volunteer</span>
+              <h3 class="role-title">Event Coordinator</h3>
+              <p class="company-name">Microsoft Student Chapter, MSIT</p>
+              <p class="role-duration">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                2024 – 2025
+              </p>
+              <p class="role-location">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Delhi, India
+              </p>
+            </div>
+            <div class="timeline-card-right">
+              <h4 class="card-subtitle">Key Responsibilities</h4>
+              <ul class="card-bullets">
+                <li class="stagger-item">Organized and managed technical events for the Annual Tech Fest AVENSIS 2025</li>
+                <li class="stagger-item">Coordinated logistics, scheduling, and volunteer teams across the fest's technical track</li>
+                <li class="stagger-item">Represented the Web Development vertical of the Microsoft Student Chapter throughout the tenure</li>
+              </ul>
+              <h4 class="card-subtitle">Key Achievements</h4>
+              <ul class="card-bullets achievements-list">
+                <li class="stagger-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+                  Successfully delivered the technical events track at AVENSIS 2025 from planning through execution
+                </li>
+                <li class="stagger-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+                  Earned a Web Development Certification for the full 2024–2025 tenure in recognition of consistent contribution
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Role 3 -->
+        <div class="timeline-item animate-on-scroll" data-animation="fadeInLeft">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-card-left">
+              <span class="employment-badge">Volunteer</span>
+              <h3 class="role-title">Event Coordinator</h3>
+              <p class="company-name">Prakriti, MSIT Event Management</p>
+              <p class="role-duration">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                2024
+              </p>
+              <p class="role-location">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Delhi, India
+              </p>
+            </div>
+            <div class="timeline-card-right">
+              <h4 class="card-subtitle">Key Responsibilities</h4>
+              <ul class="card-bullets">
+                <li class="stagger-item">Led coordination of activities across the Annual Cultural Fest ENVA 2024</li>
+                <li class="stagger-item">Managed cross-functional logistics between organizing teams, participants, and venues</li>
+                <li class="stagger-item">Kept the event schedule on track under real-time, live-event conditions</li>
+              </ul>
+              <h4 class="card-subtitle">Key Achievements</h4>
+              <ul class="card-bullets achievements-list">
+                <li class="stagger-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+                  Delivered ENVA 2024's activity coordination end-to-end without schedule slippage
+                </li>
+                <li class="stagger-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+                  Received a formal certificate of recognition for event management contribution
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- SECTION 4 — EDUCATION                      -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section id="education" class="section education-section">
+    <div class="container">
+      <div class="section-header animate-on-scroll" data-animation="fadeInUp">
+        <span class="section-eyebrow">// education</span>
+        <h2 class="section-title">Education</h2>
+      </div>
+
+      <div class="education-cards">
+        <div class="education-card animate-on-scroll" data-animation="fadeInDown">
+          <div class="edu-card-header">
+            <div class="edu-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 4 3 6 3s6-1 6-3v-5"/></svg>
+            </div>
+            <div class="edu-meta">
+              <span class="edu-mode">Full-time</span>
+              <span class="edu-duration">2023 – 2027</span>
+            </div>
+          </div>
+          <h3 class="edu-degree">Bachelor of Technology</h3>
+          <p class="edu-field">Information Technology</p>
+          <p class="edu-institution">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v3M12 14v3M16 14v3"/></svg>
+            Maharaja Surajmal Institute of Technology, Delhi
+          </p>
+          <div class="edu-cgpa">
+            <span class="cgpa-value">8.48</span>
+            <span class="cgpa-label">/ 10 CGPA</span>
+          </div>
+          <div class="edu-highlights">
+            <h4>Key Highlights</h4>
+            <ul class="highlight-list">
+              <li class="stagger-item typewriter-item">Core coursework spanning data structures, DBMS, and web technologies with a full-stack development focus</li>
+              <li class="stagger-item typewriter-item">Hands-on foundation in the MERN stack, REST API design, and secure authentication practices</li>
+              <li class="stagger-item typewriter-item">Active participation in generative AI and IoT workshops alongside the core curriculum</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- SECTION 5 — PROJECTS                       -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <div class="section-header animate-on-scroll" data-animation="fadeInUp">
+        <span class="section-eyebrow">// projects</span>
+        <h2 class="section-title">Projects</h2>
+      </div>
+
+      <div class="projects-list">
+        <!-- Project 1 -->
+        <div class="project-card animate-on-scroll" data-animation="fadeInLeft">
+          <div class="project-left">
+            <span class="project-number">01</span>
+            <span class="project-type">SaaS Product</span>
+            <span class="project-duration">Mar 2025 – Apr 2025</span>
+          </div>
+          <div class="project-right">
+            <h3 class="project-title">Resume Analyzer &amp; Report Generator</h3>
+            <p class="project-desc">A SaaS application that lets users upload a resume and get a 0–100 match score, a skill-gap analysis, likely interview Q&amp;A, and a personalized 7-day improvement roadmap — all generated through the Google Gemini API.</p>
+
+            <div class="project-outcomes">
+              <h4>Key Outcomes</h4>
+              <div class="outcome-boxes">
+                <div class="outcome-box stagger-item">
+                  <span class="outcome-number">1</span>
+                  <p>Serving 50+ live users</p>
+                </div>
+                <div class="outcome-box stagger-item">
+                  <span class="outcome-number">2</span>
+                  <p>0–100 resume match scoring engine</p>
+                </div>
+                <div class="outcome-box stagger-item">
+                  <span class="outcome-number">3</span>
+                  <p>Auto-generated PDF reports via Puppeteer</p>
+                </div>
+                <div class="outcome-box stagger-item">
+                  <span class="outcome-number">4</span>
+                  <p>Secure auth with JWT + bcrypt</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-tech">
+              <span class="tech-pill stagger-item">React.js</span>
+              <span class="tech-pill stagger-item">Node.js</span>
+              <span class="tech-pill stagger-item">Express.js</span>
+              <span class="tech-pill stagger-item">MongoDB</span>
+              <span class="tech-pill stagger-item">Google Gemini API</span>
+              <span class="tech-pill stagger-item">JWT</span>
+              <span class="tech-pill stagger-item">bcrypt</span>
+              <span class="tech-pill stagger-item">Multer</span>
+              <span class="tech-pill stagger-item">pdf-parse</span>
+              <span class="tech-pill stagger-item">Puppeteer</span>
+              <span class="tech-pill stagger-item">Netlify</span>
+              <span class="tech-pill stagger-item">Render</span>
+            </div>
+
+            <div class="project-links">
+              <a href="https://resume-analyzer-and-report-generator.netlify.app/register" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Live Demo
+              </a>
+              <a href="https://github.com/Himanshu-04-coder/Resume-Generator-And-Analyser" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                GitHub Repo
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card animate-on-scroll" data-animation="fadeInRight">
+          <div class="project-left">
+            <span class="project-number">02</span>
+            <span class="project-type">Web App</span>
+            <span class="project-duration">Apr 2025</span>
+          </div>
+          <div class="project-right">
+            <h3 class="project-title">Real-Time Currency Converter</h3>
+            <p class="project-desc">A fully responsive currency converter that pulls live exchange rates for multiple international currencies via a REST API, using async/await for smooth, non-blocking updates.</p>
+
+            <div class="project-outcomes">
+              <h4>Key Outcomes</h4>
+              <div class="outcome-boxes">
+                <div class="outcome-box stagger-item">
+                  <span class="outcome-number">1</span>
+                  <p>Live multi-currency exchange rates</p>
+                </div>
+                <div class="outcome-box stagger-item">
+                  <span class="outcome-number">2</span>
+                  <p>Fully responsive, mobile-friendly UI</p>
+                </div>
+                <div class="outcome-box stagger-item">
+                  <span class="outcome-number">3</span>
+                  <p>Async/await-driven API calls</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-tech">
+              <span class="tech-pill stagger-item">React.js</span>
+              <span class="tech-pill stagger-item">Tailwind CSS</span>
+              <span class="tech-pill stagger-item">REST API</span>
+            </div>
+
+            <div class="project-links">
+              <a href="https://international-currency-converter.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Live Demo
+              </a>
+              <a href="https://github.com/Himanshu-04-coder/CURRENCY-CONVERTER" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                GitHub Repo
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- SECTION 6 — SKILLS                         -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <div class="section-header animate-on-scroll" data-animation="fadeInUp">
+        <span class="section-eyebrow">// skills</span>
+        <h2 class="section-title">Skills &amp; Expertise</h2>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Programming Languages -->
+        <div class="skill-category-card animate-on-scroll" data-animation="scaleIn">
+          <div class="skill-cat-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <h3 class="skill-cat-title">Programming Languages</h3>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-info"><span class="skill-name">JavaScript (ES6+)</span><span class="skill-percent" data-target="88">0%</span></div>
+              <div class="progress-track"><div class="progress-bar" data-progress="88"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span class="skill-name">SQL</span><span class="skill-percent" data-target="75">0%</span></div>
+              <div class="progress-track"><div class="progress-bar" data-progress="75"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span class="skill-name">HTML5 / CSS3</span><span class="skill-percent" data-target="90">0%</span></div>
+              <div class="progress-track"><div class="progress-bar" data-progress="90"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Frontend Development -->
+        <div class="skill-category-card animate-on-scroll" data-animation="scaleIn">
+          <div class="skill-cat-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <h3 class="skill-cat-title">Frontend Development</h3>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-info"><span class="skill-name">React.js</span><span class="skill-percent" data-target="88">0%</span></div>
+              <div class="progress-track"><div class="progress-bar" data-progress="88"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span class="skill-name">Tailwind CSS</span><span class="skill-percent" data-target="85">0%</span></div>
+              <div class="progress-track"><div class="progress-bar" data-progress="85"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span class="skill-name">Responsive / Component-Based Design</span><span class="skill-percent" data-target="82">0%</span></div>
+              <div class="progress-track"><div class="progress-bar" data-progress="82"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Backend Development -->
+        <div class="skill-category-card animate-on-scroll" data-animation="scaleIn">
+          <div class="skill-cat-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+          </div>
+          <h3 class="skill-cat-title">Backend Development</h3>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-info"><span class="skill-name">Node.js / Express.js</span><span class="skill-percent" data-target="85">0%</span></div>
+              <div class="progress-track"><div class="progress-bar" data-progress="85"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span class="skill-name">REST API Development</span><span class="skill-percent" data-target="80">0%</span></div>
+              <div class="progress-track"><div class="progress-bar" data-progress="80"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span class="skill-name">JWT Authentication / bcrypt</span><span class="skill-percent" data-target="78">0%</span></div>
+              <div class="progress-track"><div class="progress-bar" data-progress="78"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Database Management -->
+        <div class="skill-category-card animate-on-scroll" data-animation="scaleIn">
+          <div class="skill-cat-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+          </div>
+          <h3 class="skill-cat-title">Database Management</h3>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-info"><span class="skill-name">MongoDB</span><span class="skill-percent" data-target="80">0%</span></div>
+              <div class="progress-track"><div class="progress-bar" data-progress="80"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span class="skill-name">MongoDB Atlas</span><span class="skill-percent" data-target="76">0%</span></div>
+              <div class="progress-track"><div class="progress-bar" data-progress="76"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tools and Platforms -->
+        <div class="skill-category-card animate-on-scroll" data-animation="scaleIn">
+          <div class="skill-cat-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+          </div>
+          <h3 class="skill-cat-title">Tools &amp; Platforms</h3>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-info"><span class="skill-name">Git / GitHub</span><span class="skill-percent" data-target="88">0%</span></div>
+              <div class="progress-track"><div class="progress-bar" data-progress="88"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span class="skill-name">Postman</span><span class="skill-percent" data-target="80">0%</span></div>
+              <div class="progress-track"><div class="progress-bar" data-progress="80"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span class="skill-name">Netlify / Render</span><span class="skill-percent" data-target="74">0%</span></div>
+              <div class="progress-track"><div class="progress-bar" data-progress="74"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Core Competencies -->
+        <div class="skill-category-card animate-on-scroll" data-animation="scaleIn">
+          <div class="skill-cat-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+          <h3 class="skill-cat-title">Core Competencies</h3>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-info"><span class="skill-name">Full Stack Development</span><span class="skill-percent" data-target="86">0%</span></div>
+              <div class="progress-track"><div class="progress-bar" data-progress="86"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span class="skill-name">AI Integration</span><span class="skill-percent" data-target="82">0%</span></div>
+              <div class="progress-track"><div class="progress-bar" data-progress="82"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span class="skill-name">Team Coordination</span><span class="skill-percent" data-target="90">0%</span></div>
+              <div class="progress-track"><div class="progress-bar" data-progress="90"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- SECTION 7 — CERTIFICATIONS                 -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section id="certifications" class="section certifications-section">
+    <div class="container">
+      <div class="section-header animate-on-scroll" data-animation="fadeInUp">
+        <span class="section-eyebrow">// certifications</span>
+        <h2 class="section-title">Certifications</h2>
+      </div>
+
+      <div class="cert-grid">
+        <!-- Oracle -->
+        <div class="cert-card animate-on-scroll" data-animation="fadeInUp">
+          <div class="cert-image-wrapper">
+            <img src="assets/images/certificates/oracle-ai-foundations.jpg" alt="Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate" class="cert-image" loading="lazy" />
+          </div>
+          <div class="cert-info">
+            <span class="cert-provider oracle">Oracle University</span>
+            <h3 class="cert-title">Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate</h3>
+            <p class="cert-date">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              September 2025
+            </p>
+          </div>
+        </div>
+
+        <!-- Microsoft GitHub -->
+        <div class="cert-card animate-on-scroll" data-animation="fadeInUp">
+          <div class="cert-image-wrapper">
+            <img src="assets/images/certificates/microsoft-github.jpg" alt="Microsoft Introduction to GitHub" class="cert-image" loading="lazy" />
+          </div>
+          <div class="cert-info">
+            <span class="cert-provider microsoft">Microsoft</span>
+            <h3 class="cert-title">Microsoft Introduction to GitHub</h3>
+            <p class="cert-date">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              April 2026
+            </p>
+          </div>
+        </div>
+
+        <!-- Gen AI Workshop -->
+        <div class="cert-card animate-on-scroll" data-animation="fadeInUp">
+          <div class="cert-image-wrapper">
+            <img src="assets/images/certificates/genai-workshop.jpg" alt="Generative AI Workshop" class="cert-image" loading="lazy" />
+          </div>
+          <div class="cert-info">
+            <span class="cert-provider workshop">DUCAT at MSIT</span>
+            <h3 class="cert-title">Generative AI Workshop</h3>
+            <p class="cert-date">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              2025
+            </p>
+          </div>
+        </div>
+
+        <!-- IoT Workshop -->
+        <div class="cert-card animate-on-scroll" data-animation="fadeInUp">
+          <div class="cert-image-wrapper">
+            <img src="assets/images/certificates/nptel-java.jpg" alt="IoT Workshop / NPTEL Programming in Java" class="cert-image" loading="lazy" />
+          </div>
+          <div class="cert-info">
+            <span class="cert-provider workshop">NPTEL / IIT Kharagpur</span>
+            <h3 class="cert-title">Programming in Java — Elite Certificate</h3>
+            <p class="cert-date">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              Jan – Apr 2025
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- SECTION 8 — ACHIEVEMENTS                   -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section id="achievements" class="section achievements-section">
+    <div class="container">
+      <div class="section-header animate-on-scroll" data-animation="fadeInUp">
+        <span class="section-eyebrow">// achievements</span>
+        <h2 class="section-title">Achievements &amp; Recognition</h2>
+        <p class="section-subtitle">Milestones earned through building, leading, and showing up consistently.</p>
+      </div>
+
+      <!-- Stat Counters -->
+      <div class="stats-row animate-on-scroll" data-animation="fadeInUp">
+        <div class="stat-item">
+          <span class="stat-number" data-target="2">0</span>
+          <span class="stat-suffix">+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="4">0</span>
+          <span class="stat-suffix">+</span>
+          <span class="stat-label">Certifications</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="2">0</span>
+          <span class="stat-suffix"></span>
+          <span class="stat-label">Projects</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="3">0</span>
+          <span class="stat-suffix"></span>
+          <span class="stat-label">Awards</span>
+        </div>
+      </div>
+
+      <!-- Achievement Cards -->
+      <div class="achievement-cards">
+        <!-- Achievement 1 -->
+        <div class="achievement-card animate-on-scroll" data-animation="scaleIn">
+          <div class="achievement-image-wrapper">
+            <img src="assets/images/achievements/avensis-2025-certificate.jpg" alt="Event Coordination, AVENSIS 2025" class="achievement-image" loading="lazy" />
+          </div>
+          <div class="achievement-content">
+            <div class="achievement-meta">
+              <span class="achievement-badge professional">Professional</span>
+              <span class="achievement-year">2025</span>
+            </div>
+            <h3 class="achievement-title">Event Coordination, AVENSIS 2025</h3>
+            <p class="achievement-institution">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11"/></svg>
+              Microsoft Student Chapter, MSIT
+            </p>
+            <p class="achievement-desc">Certificate of recognition for organizing and managing the technical events track at the Annual Tech Fest.</p>
+          </div>
+        </div>
+
+        <!-- Achievement 2 -->
+        <div class="achievement-card animate-on-scroll" data-animation="scaleIn">
+          <div class="achievement-image-wrapper">
+            <img src="assets/images/achievements/web-dev-tenure-certificate.jpg" alt="Web Development Certification, Tenure" class="achievement-image" loading="lazy" />
+          </div>
+          <div class="achievement-content">
+            <div class="achievement-meta">
+              <span class="achievement-badge professional">Professional</span>
+              <span class="achievement-year">2024–25</span>
+            </div>
+            <h3 class="achievement-title">Web Development Certification, Tenure</h3>
+            <p class="achievement-institution">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11"/></svg>
+              Microsoft Student Chapter, MSIT
+            </p>
+            <p class="achievement-desc">Recognized for a full-tenure contribution to the Web Development vertical of the chapter.</p>
+          </div>
+        </div>
+
+        <!-- Achievement 3 -->
+        <div class="achievement-card animate-on-scroll" data-animation="scaleIn">
+          <div class="achievement-image-wrapper">
+            <img src="assets/images/achievements/enva-2024-certificate.jpg" alt="Event Coordination, ENVA 2024" class="achievement-image" loading="lazy" />
+          </div>
+          <div class="achievement-content">
+            <div class="achievement-meta">
+              <span class="achievement-badge academic">Academic</span>
+              <span class="achievement-year">2024</span>
+            </div>
+            <h3 class="achievement-title">Event Coordination, ENVA 2024</h3>
+            <p class="achievement-institution">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11"/></svg>
+              Prakriti, MSIT Event Management
+            </p>
+            <p class="achievement-desc">Certificate for leading coordination of activities across the Annual Cultural Fest.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- SECTION 9 — CONTACT                        -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-header animate-on-scroll" data-animation="fadeInUp">
+        <span class="section-eyebrow">// contact</span>
+        <h2 class="section-title">Let's Talk</h2>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Left: Contact Form -->
+        <div class="contact-form-wrapper animate-on-scroll" data-animation="slideInAngle">
+          <h3 class="contact-form-title">Send Me a Message</h3>
+          <form id="contact-form" class="contact-form">
+            <div class="form-group">
+              <input type="text" id="contact-name" name="name" required autocomplete="name" />
+              <label for="contact-name" class="floating-label">Full Name</label>
+              <div class="field-underline"></div>
+            </div>
+            <div class="form-group">
+              <input type="email" id="contact-email" name="email" required autocomplete="email" />
+              <label for="contact-email" class="floating-label">Email Address</label>
+              <div class="field-underline"></div>
+            </div>
+            <div class="form-group">
+              <input type="text" id="contact-subject" name="subject" required />
+              <label for="contact-subject" class="floating-label">Subject</label>
+              <div class="field-underline"></div>
+            </div>
+            <div class="form-group">
+              <textarea id="contact-message" name="message" rows="5" required></textarea>
+              <label for="contact-message" class="floating-label">Message</label>
+              <div class="field-underline"></div>
+            </div>
+            <button type="submit" class="btn btn-send" id="send-btn">
+              <span>Send Message</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+          </form>
+        </div>
+
+        <!-- Right: Contact Info -->
+        <div class="contact-info-panel animate-on-scroll" data-animation="fadeInRight">
+          <h3 class="contact-info-title">Contact Information</h3>
+          <p class="contact-info-subtitle">Feel free to reach out through any of these channels.</p>
+
+          <div class="contact-info-rows">
+            <a href="mailto:himanshusingh8102004@gmail.com" class="contact-row">
+              <div class="contact-row-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div class="contact-row-text">
+                <span class="contact-row-label">Email</span>
+                <span class="contact-row-value">himanshusingh8102004@gmail.com</span>
+              </div>
+            </a>
+            <a href="tel:+919268251208" class="contact-row">
+              <div class="contact-row-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div class="contact-row-text">
+                <span class="contact-row-label">Phone</span>
+                <span class="contact-row-value">+91-9268251208</span>
+              </div>
+            </a>
+            <div class="contact-row">
+              <div class="contact-row-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div class="contact-row-text">
+                <span class="contact-row-label">Location</span>
+                <span class="contact-row-value">Delhi, India</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-socials">
+            <a href="https://www.linkedin.com/in/himanshu-singh-4u/" target="_blank" rel="noopener noreferrer" class="contact-social-icon" aria-label="LinkedIn">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a href="https://github.com/Himanshu-04-coder" target="_blank" rel="noopener noreferrer" class="contact-social-icon" aria-label="GitHub">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- FOOTER                                      -->
+  <!-- ═══════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <a href="#landing" class="footer-logo">HS</a>
+        <p class="footer-name">Himanshu Singh</p>
+        <p class="footer-tagline">Building full-stack, one deploy at a time.</p>
+        <div class="footer-socials">
+          <a href="https://github.com/Himanshu-04-coder" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/himanshu-singh-4u/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="mailto:himanshusingh8102004@gmail.com" aria-label="Email">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </a>
+        </div>
+        <p class="footer-copyright">&copy; 2025 Himanshu Singh. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
