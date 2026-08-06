@@ -343,7 +343,7 @@ ul { list-style: none; }
 
 /* View My Work buttons */
 .about-view-work {
-  display: flex; flex-direction: column; gap: 0.6rem; margin-top: 1.5rem;
+  display: flex; flex-direction: column; gap: 0.6rem; margin-top: 1.5rem; align-items:center;
 }
 .view-work-btn {
   display: inline-flex; align-items: center; gap: 8px;
