@@ -384,32 +384,30 @@ ul { list-style: none; }
    SECTION 3 — EXPERIENCE
    ═══════════════════════════════════════════ */
 .experience-section { background: var(--bg-primary); }
-.timeline { position: relative; max-width: 1000px; margin: 0 auto; }
+.timeline { position: relative; margin: 0 auto; }
 .timeline::before {
-  content: ''; position: absolute; left: 50%; top: 0; bottom: 0;
+  content: ''; position: absolute; left: 20px; top: 0; bottom: 0;
   width: 2px; background: linear-gradient(to bottom, var(--gold), var(--teal), var(--gold));
-  transform: translateX(-50%);
 }
 
 .timeline-item {
-  display: flex; justify-content: flex-end; padding: 0 0 3rem;
-  position: relative; width: 50%;
+  display: flex; padding: 0 0 3rem 50px;
+  position: relative; width: 100%;
 }
-.timeline-item:nth-child(odd) { align-self: flex-start; padding-right: 3rem; }
-.timeline-item:nth-child(even) { align-self: flex-end; margin-left: 50%; padding-left: 3rem; }
+.timeline-item:last-child { padding-bottom: 1.5rem; }
 
 .timeline-dot {
-  position: absolute; top: 1.5rem; width: 16px; height: 16px;
+  position: absolute; top: 1.5rem; left: 12px;
+  width: 16px; height: 16px;
   background: var(--bg-primary); border: 3px solid var(--gold);
   border-radius: 50%; z-index: 2;
 }
-.timeline-item:nth-child(odd) .timeline-dot { right: -8px; }
-.timeline-item:nth-child(even) .timeline-dot { left: -8px; }
 
 .timeline-card {
   background: var(--bg-card); border-radius: var(--border-radius);
   overflow: hidden; display: flex; transition: var(--transition);
   border: 1px solid var(--border);
+  width: 100%;
 }
 .timeline-card:hover {
   transform: translateY(-6px);
@@ -418,7 +416,7 @@ ul { list-style: none; }
 }
 
 .timeline-card-left {
-  background: var(--bg-secondary); padding: 1.5rem; min-width: 180px;
+  background: var(--bg-secondary); padding: 2rem; min-width: 240px;
   display: flex; flex-direction: column; gap: 0.5rem;
   border-right: 1px solid var(--border);
 }
@@ -438,7 +436,7 @@ ul { list-style: none; }
 }
 .role-duration svg, .role-location svg { color: var(--gold); flex-shrink: 0; }
 
-.timeline-card-right { padding: 1.5rem; flex: 1; }
+.timeline-card-right { padding: 2rem; flex: 1; }
 .card-subtitle {
   font-family: var(--font-mono); font-size: 0.78rem;
   color: var(--teal); text-transform: uppercase; letter-spacing: 1px;
@@ -896,11 +894,6 @@ ul { list-style: none; }
   .about-cards { grid-template-columns: 1fr; }
   .about-summary { text-align: left; }
 
-  .timeline::before { left: 20px; }
-  .timeline-item { width: 100%; padding-left: 50px !important; padding-right: 0 !important; }
-  .timeline-item:nth-child(even) { margin-left: 0; padding-left: 50px !important; }
-  .timeline-item:nth-child(odd) .timeline-dot,
-  .timeline-item:nth-child(even) .timeline-dot { left: 12px; right: auto; }
   .timeline-card { flex-direction: column; }
   .timeline-card-left { min-width: auto; border-right: none; border-bottom: 1px solid var(--border); }
 
